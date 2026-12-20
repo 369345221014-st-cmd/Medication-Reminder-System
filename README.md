@@ -1,5 +1,23 @@
-# Vue 3 + Vite
+# Medication-Reminder-System
 
-This template should help get you started developing with Vue 3 in Vite. The template uses Vue 3 `<script setup>` SFCs, check out the [script setup docs](https://v3.vuejs.org/api/sfc-script-setup.html#sfc-script-setup) to learn more.
+ระบบแจ้งเตือนการทานยาของผู้สูงอายุ (ทีม: น้ำแข็งใส)
 
-Learn more about IDE Support for Vue in the [Vue Docs Scaling up Guide](https://vuejs.org/guide/scaling-up/tooling.html#ide-support).
+## ลิงก์ที่เกี่ยวข้อง
+- GitHub Repository: https://github.com/369345221014-st-cmd/Medication-Reminder-System
+- เว็บไซต์บน Netlify: http://192.168.198.203:5173/
+
+## สมาชิกทีม
+- นางสาวธนพร กาฬภักดี (014)
+- นายธนภัทร ฐิติวิวัฒน์ (015)
+- นางสาวมนต์ธกานต์ ศรีชลวงศ์ (024)
+
+## การตั้งค่า Environment Variables
+คัดลอก `.env.example` เป็น `.env.local` แล้วกรอกค่าจริง
+- `VITE_SUPABASE_URL`
+- `VITE_SUPABASE_ANON_KEY`
+
+## วิธีติดตั้งและรันโปรเจกต์
+```bash
+npm install
+npm run dev
+```
